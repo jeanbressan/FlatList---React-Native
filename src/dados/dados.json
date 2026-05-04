@@ -1,0 +1,17 @@
+[
+  { "id": "1", "item": "Capacete", "status": "Equipado" },
+  { "id": "2", "item": "Capacete de Urso", "status": "Inventário" },
+  { "id": "3", "item": "Torso de Guerreiro", "status": "Equipado" },
+  { "id": "4", "item": "Torso do Dragão Rei", "status": "Inventário" },
+  { "id": "5", "item": "Luvas de Ladrão", "status": "Equipado" },
+  { "id": "6", "item": "Luvas da Neve Dourada", "status": "Inventário" },
+  { "id": "7", "item": "Calças da Noite", "status": "Equipado" },
+  { "id": "8", "item": "Calças de Sansão", "status": "Inventário" },
+  { "id": "9", "item": "Botas de Camponeiro", "status": "Equipado" },
+  { "id": "10", "item": "Botas dos Céus Azuis", "status": "Inventário" },
+  { "id": "11", "item": "Espada da Morta", "status": "Equipado" },
+  { "id": "12", "item": "Espada Escarlate Vermelha Sangue", "status": "Inventário" },
+  { "id": "13", "item": "Arco do Dragão Rei", "status": "Equipado" },
+  { "id": "14", "item": "Capa dos Anjos Celestiais", "status": "Equipado" },
+  { "id": "15", "item": "Machado do Rei Long", "status": "Equipado" }
+]
